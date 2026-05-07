@@ -1,0 +1,64 @@
+.ingredient-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 15px 25px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    border: 1px solid #f0f0f0;
+    transition: all 0.2s ease-in-out;
+}
+
+.ingredient-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.05);
+    border-color: #e0e0e0;
+}
+
+.ingredient-item-image {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.ingredient-item-text {
+    flex-grow: 1;
+}
+
+.ingredient-item-text p:first-child {
+    margin: 0 0 4px 0;
+    font-weight: 700;
+    font-size: 18px;
+    color: #2d3436;
+}
+
+.ingredient-item-text p:last-child {
+    margin: 0;
+    font-size: 14px;
+    color: #636e72;
+}
+
+.ingredient-item-btn {
+    background-color: #ff0017;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.1s ease;
+    outline: none;
+}
+
+.ingredient-item-btn:hover {
+    background-color: #ff5e69;
+}
+
+.ingredient-item-btn:active {
+    background-color: #b30000;
+    transform: scale(0.95);
+    box-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.2);
+}
