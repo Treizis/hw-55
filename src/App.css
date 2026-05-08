@@ -1,0 +1,18 @@
+.App {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+.container-ingredients,
+.container-burger {
+    border: 1px solid white;
+    border-radius: 10px;
+    padding: 40px;
+    min-width: 350px;
+}
+
+h2 {
+    margin-bottom: 35px;
+}
